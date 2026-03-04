@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Benjamin Brès | Portfolio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --black: #0F0F0F;
+    --red: #E10600;
+    --white: #ffffff;
+    --gray: #d9d9d9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--black);
+    color: var(--white);
+}
+
+section {
+    padding: 80px 10%;
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    border-left: 4px solid var(--red);
+    padding-left: 15px;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #0F0F0F 60%, #1a1a1a);
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    margin: 15px 0;
+    font-weight: 300;
+}
+
+.hero .slogan {
+    color: var(--red);
+    font-weight: 600;
+}
+
+.btn {
+    margin-top: 25px;
+    padding: 12px 30px;
+    border: 2px solid var(--red);
+    background: transparent;
+    color: var(--white);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: var(--red);
+    transform: translateY(-3px);
+}
+
+/* CARDS */
+.card {
+    background: #1a1a1a;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(225,6,0,0.2);
+}
+
+/* COMPETENCE BARS */
+.skill {
+    margin-bottom: 20px;
+}
+
+.skill-name {
+    margin-bottom: 5px;
+}
+
+.skill-bar {
+    width: 100%;
+    height: 8px;
+    background: #333;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.skill-fill {
+    height: 100%;
+    width: 0;
+    background: var(--red);
+    transition: width 1.5s ease;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #111;
+    font-size: 0.9rem;
+}
+
+/* SCROLL ANIMATION */
+.hidden {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Benjamin Brès</h1>
+    <p>Apprenti Commercial Véhicules Neufs</p>
+    <p>BUT TC – Parcours BDMRC (2ème année – Alternance)</p>
+    <p class="slogan">"Transformer chaque négociation en relation durable."</p>
+    <a href="#contact"><button class="btn">Me contacter</button></a>
+</section>
+
+<!-- A PROPOS -->
+<section class="hidden">
+    <h2>À propos</h2>
+    <div class="card">
+        <p>Actuellement en 2ème année de BUT Techniques de Commercialisation, parcours BDMRC, je suis apprenti commercial véhicules neufs chez Renault.
+        Passionné par l’automobile et la performance commerciale, j’ai choisi l’alternance pour développer des compétences concrètes sur le terrain et évoluer vers un poste de commercial automobile, avec l’ambition à long terme de devenir chef des ventes.</p>
+    </div>
+</section>
+
+<!-- PARCOURS -->
+<section class="hidden">
+    <h2>Parcours</h2>
+    <div class="card">Baccalauréat STMG</div>
+    <div class="card">BUT TC – Parcours BDMRC</div>
+    <div class="card">Permis de conduire</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="hidden">
+    <h2>Expérience Professionnelle</h2>
+    <div class="card">
+        <h3>Renault AUTO DAUPHINE SMH</h3>
+        <p><strong>Poste :</strong> Apprenti Commercial Véhicules Neufs</p>
+        <br>
+        <strong>Missions :</strong>
+        <ul>
+            <li>Accueil et découverte des besoins</li>
+            <li>Négociation</li>
+            <li>Gestion des reprises</li>
+            <li>Prospection téléphonique et terrain</li>
+            <li>Fidélisation</li>
+            <li>Utilisation quotidienne d’un CRM</li>
+            <li>Création d’une expérience client</li>
+        </ul>
+        <br>
+        <strong>Résultats :</strong>
+        <ul>
+            <li>10 ventes réalisées</li>
+            <li>Avis clients positifs</li>
+        </ul>
+        <br>
+        <strong>Compétences développées :</strong>
+        <ul>
+            <li>Écoute active</li>
+            <li>Gestion des objections</li>
+            <li>Closing</li>
+            <li>Organisation commerciale</li>
+        </ul>
+    </div>
+</section>
+
+<!-- COMPETENCES -->
+<section class="hidden">
+    <h2>Compétences</h2>
+    <div class="skill">
+        <div class="skill-name">Prospection</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+    </div>
+    <div class="skill">
+        <div class="skill-name">Négociation</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+    </div>
+    <div class="skill">
+        <div class="skill-name">Closing</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="75%"></div></div>
+    </div>
+    <div class="skill">
+        <div class="skill-name">Fidélisation</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+    </div>
+    <div class="skill">
+        <div class="skill-name">Relation client</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+    </div>
+    <div class="skill">
+        <div class="skill-name">Utilisation CRM</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+    </div>
+</section>
+
+<!-- PROJET -->
+<section class="hidden">
+    <h2>Projet Professionnel</h2>
+    <div class="card">
+        <p><strong>Court terme :</strong> Devenir commercial automobile performant.</p>
+        <p><strong>Long terme :</strong> Devenir chef des ventes et manager une équipe commerciale.</p>
+    </div>
+</section>
+
+<!-- QUALITES -->
+<section class="hidden">
+    <h2>Qualités & Axe d'amélioration</h2>
+    <div class="card">
+        <ul>
+            <li>Rigoureux</li>
+            <li>Proactif</li>
+            <li>Organisé</li>
+            <li>Motivé par les objectifs</li>
+        </ul>
+        <br>
+        <p><strong>Axe d'amélioration :</strong> Perfectionnement des techniques de négociation avancée.</p>
+    </div>
+</section>
+
+<!-- PASSION -->
+<section class="hidden">
+    <h2>Passion Automobile</h2>
+    <div class="card">
+        <p>L’automobile est bien plus qu’un secteur pour moi : c’est une véritable passion.
+        Elle nourrit mon ambition, ma culture produit et ma capacité à transmettre de l’enthousiasme aux clients.
+        Mon objectif est de transformer cette passion en performance commerciale durable et en leadership futur.</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+    <p>Benjamin Brès</p>
+    <p>Email : benjamin.bres@email.com</p>
+    <p>LinkedIn : linkedin.com/in/benjaminbres</p>
+</footer>
+
+<script>
+// Scroll animation
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add('show');
+
+            // Animate skill bars
+            entry.target.querySelectorAll('.skill-fill').forEach(bar => {
+                bar.style.width = bar.getAttribute('data-width');
+            });
+        }
+    });
+});
+
+document.querySelectorAll('.hidden').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
